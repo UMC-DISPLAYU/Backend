@@ -696,7 +696,9 @@ class DisplayArtworkMediaControllerTest {
     create(videos).andExpect(jsonPath("$.success.data.images.length()").value(12));
     update(artworkId(), videos)
         .andExpect(status().isOk())
-        .andExpect(jsonPath("$.success.data.images.length()").value(12));
+        .andExpect(jsonPath("$.success.data.images.length()").value(12))
+        .andExpect(jsonPath("$.success.data.images[0].mediaType").value("VIDEO"))
+        .andExpect(jsonPath("$.success.data.images[1].mediaType").value("VIDEO"));
   }
 
   @Test

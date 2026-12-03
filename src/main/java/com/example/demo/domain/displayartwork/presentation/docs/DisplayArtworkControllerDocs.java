@@ -454,6 +454,7 @@ public interface DisplayArtworkControllerDocs {
           images와 parts에는 화면에 남은 전체 목록을 보냅니다. parts를 생략하면 기존 추가 작품을 유지하고 빈 배열이면 모두 삭제합니다.
           작품을 삭제하거나 순서를 변경하면 최종 parts 순서에 맞춰 ARTWORK 미디어의 partIndex도 보냅니다.
           작품 2부터는 작품명과 사진(IMAGE) 1장 이상이 필요합니다. 작품 1의 미디어는 partIndex를 생략할 수 있습니다.
+          연작 전체에 작품 사진은 최대 10장까지 등록할 수 있고, 작품 영상은 개수 제한이 없습니다.
           """)
   ApiResponseBody<DisplayArtworkResponse> updateDisplayArtwork(
       @Parameter(description = "수정할 작품 ID") @PathVariable @Positive Long artworkId,
