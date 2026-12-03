@@ -6,8 +6,8 @@
 
 | 항목 | 전시 포스터 | 작품 |
 | --- | --- | --- |
-| 미디어 개수 | 대표 1개와 추가 최대 4개 | 연작 전체에서 ARTWORK 최대 10개 |
-| 영상 개수 | 최종 전체 목록에서 최대 1개 | ARTWORK 10개 안에서 여러 개 허용 |
+| 미디어 개수 | 대표 1개와 추가 최대 9개 | 연작 전체에서 ARTWORK 사진 최대 10장 |
+| 영상 개수 | 최종 전체 목록에서 최대 1개 | ARTWORK 영상은 개수 제한 없음 |
 | 영상 크기 | 200,000,000 bytes 이하 | 500,000,000 bytes 이하 |
 | 길이 | 프론트에서 30초 이하 검사 | 프론트에서 180초 이하 검사 |
 | 업로드 domain | display | artwork |
@@ -110,7 +110,7 @@ POST /api/v1/artworks와 PATCH /api/v1/artworks/{artworkId}의 기존 images 항
 | --- | --- |
 | 신고 크기 또는 실제 크기 초과 | 400 INVALID_INPUT_VALUE |
 | 잘못된 미디어 조합이나 용도 경로 | 400 INVALID_INPUT_VALUE |
-| 작품의 개수·작업 과정 영상·기존 영상 타입 변경 | 400 INVALID_ARTWORK_MEDIA |
+| 연작 전체 작품 사진 10장 초과·작업 과정 영상·기존 영상 타입 변경 | 400 INVALID_ARTWORK_MEDIA |
 | S3에서 파일 없음 확인 | 400 INVALID_INPUT_VALUE |
 | 허용하지 않는 Content-Type | 415 UNSUPPORTED_MEDIA_TYPE |
 | S3 권한 또는 통신 오류 | 502 EXTERNAL_API_ERROR |
