@@ -42,6 +42,7 @@ public class KakaoOAuthClient implements KakaoOAuthClientPort {
         .queryParam("client_id", properties.client().id())
         .queryParam("redirect_uri", properties.redirectUri())
         .queryParam("response_type", "code")
+        .queryParam("prompt", "select_account")
         .queryParam("scope", REQUIRED_SCOPES)
         .queryParam("state", state)
         .build()
